@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моё Портфолио</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Портфо<span>лио</span></a>
+                
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                
+                <ul class="nav-links">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#skills">Навыки</a></li>
+                    <li><a href="#portfolio">Портфолио</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный раздел -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Привет, я <span id="typed-text"></span></h1>
+            <p>Фронтенд-разработчик и веб-дизайнер, создающий современные, адаптивные и интерактивные веб-сайты.</p>
+            <a href="#portfolio" class="btn">Смотреть работы</a>
+        </div>
+    </section>
+
+    <!-- О себе -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Обо мне</h2>
+                <p>Узнайте больше о моем опыте и профессиональном пути</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="Моя фотография">
+                </div>
+                <div class="about-text">
+                    <h3>Моя история</h3>
+                    <p>Я веб-разработчик с более чем 3-летним опытом создания современных и интуитивно понятных веб-сайтов. Специализируюсь на фронтенд-разработке с использованием HTML, CSS и JavaScript.</p>
+                    <p>Моя цель - создавать не только визуально привлекательные, но и функциональные веб-приложения, которые решают задачи пользователей и бизнеса.</p>
+                    <p>Постоянно изучаю новые технологии и фреймворки, чтобы оставаться в курсе современных трендов веб-разработки.</p>
+                    
+                    <div class="stats-container">
+                        <h4>Статистика:</h4>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="counter" data-target="24">0</div>
+                                <p>Завершенных проекта</p>
+                            </div>
+                            <div class="stat-item">
+                                <div class="counter" data-target="3">0</div>
+                                <p>Года опыта</p>
+                            </div>
+                            <div class="stat-item">
+                                <div class="counter" data-target="18">0</div>
+                                <p>Довольных клиентов</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Навыки -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-title">
+                <h2>Мои навыки</h2>
+                <p>Технологии и инструменты, которые я использую в работе</p>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skill-item hidden">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML5</h3>
+                    <p>Семантическая верстка, доступность, современные API</p>
+                </div>
+                
+                <div class="skill-item hidden">
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS3</h3>
+                    <p>Flexbox, Grid, анимации, адаптивный дизайн</p>
+                </div>
+                
+                <div class="skill-item hidden">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>ES6+, DOM манипуляции, асинхронное программирование</p>
+                </div>
+                
+                <div class="skill-item hidden">
+                    <div class="skill-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Дизайн</h3>
+                    <p>Прототипирование, пользовательские интерфейсы, Figma</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Портфолио -->
+    <section id="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>Мое портфолио</h2>
+                <p>Примеры моих последних работ</p>
+            </div>
+            
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">Все работы</button>
+                <button class="filter-btn" data-filter="web">Веб-сайты</button>
+                <button class="filter-btn" data-filter="app">Приложения</button>
+                <button class="filter-btn" data-filter="design">Дизайн</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="Проект 1" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Корпоративный сайт</h3>
+                        <p>Полнофункциональный сайт для IT-компании</p>
+                        <a href="#" class="btn portfolio-btn">Подробнее</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="app">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="Проект 2" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Мобильное приложение</h3>
+                        <p>Приложение для управления задачами</p>
+                        <a href="#" class="btn portfolio-btn">Подробнее</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="design">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=928&q=80" alt="Проект 3" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <h3>Дизайн интерфейса</h3>
+                        <p>UI/UX дизайн для финансового сервиса</p>
+                        <a href="#" class="btn portfolio-btn">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Свяжитесь со мной</h2>
+                <p>Готовы обсудить ваш проект? Напишите мне!</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Адрес</h3>
+                            <p>г. Москва, ул. Примерная, д. 10</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Телефон</h3>
+                            <p>+7 (999) 123-45-67</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>hello@portfolio.ru</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Ваше имя" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Ваш Email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Ваше сообщение" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            
+            <p>&copy; 2023 Моё Портфолио. Все права защищены.</p>
+            <div class="copyright">
+                <p>Сайт создан с использованием HTML, CSS и JavaScript</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
