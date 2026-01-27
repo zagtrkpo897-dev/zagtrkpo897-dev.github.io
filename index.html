@@ -3,249 +3,408 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Моё Портфолио</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>QuickBuy - Маркетплейс №1</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Шапка сайта -->
-    <header>
+    <!-- Шапка -->
+    <header class="header">
         <div class="container">
-            <nav>
-                <a href="#" class="logo">Портфо<span>лио</span></a>
-                
-                <div class="menu-toggle" id="mobile-menu">
-                    <i class="fas fa-bars"></i>
+            <div class="header-top">
+                <div class="logo">
+                    <i class="fas fa-bolt"></i>
+                    <span>QuickBuy</span>
                 </div>
-                
-                <ul class="nav-links">
-                    <li><a href="#home">Главная</a></li>
-                    <li><a href="#about">Обо мне</a></li>
-                    <li><a href="#skills">Навыки</a></li>
-                    <li><a href="#portfolio">Портфолио</a></li>
-                    <li><a href="#contact">Контакты</a></li>
-                </ul>
+                <div class="search">
+                    <input type="text" id="searchInput" placeholder="Искать товары, бренды и категории...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="user-menu">
+                    <a href="#" class="cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span id="cartCount">5</span>
+                    </a>
+                    <a href="#" class="favorites">
+                        <i class="fas fa-heart"></i>
+                        <span>Избранное</span>
+                    </a>
+                    <a href="#" class="login">
+                        <i class="fas fa-user"></i>
+                        <span>Войти</span>
+                    </a>
+                </div>
+            </div>
+            
+            <nav class="categories">
+                <a href="#" class="active">Главная</a>
+                <a href="#">Электроника</a>
+                <a href="#">Одежда</a>
+                <a href="#">Красота</a>
+                <a href="#">Дом и сад</a>
+                <a href="#">Спорт</a>
+                <a href="#">Книги</a>
+                <a href="#">Автотовары</a>
+                <a href="#">Детские товары</a>
+                <a href="#">Зоотовары</a>
+                <a href="#">Игры</a>
+                <a href="#">Продукты</a>
             </nav>
         </div>
     </header>
 
-    <!-- Главный раздел -->
-    <section class="hero" id="home">
-        <div class="container">
-            <h1>Привет, я <span id="typed-text"></span></h1>
-            <p>Фронтенд-разработчик и веб-дизайнер, создающий современные, адаптивные и интерактивные веб-сайты.</p>
-            <a href="#portfolio" class="btn">Смотреть работы</a>
-        </div>
-    </section>
+    <!-- Основной контент -->
+    <main class="container">
+        <!-- Баннеры -->
+        <section class="banners">
+            <div class="main-banner">
+                <div class="banner-content">
+                    <h1>Мега распродажа!</h1>
+                    <p>Скидки до 80% на тысячи товаров. Только до 30 декабря.</p>
+                    <button class="banner-btn">Смотреть акции</button>
+                </div>
+            </div>
+            <div class="secondary-banners">
+                <div class="small-banner banner-delivery">
+                    <h3>Бесплатная доставка</h3>
+                    <p>При заказе от 1999 ₽</p>
+                </div>
+                <div class="small-banner banner-cashback">
+                    <h3>Кэшбэк 10%</h3>
+                    <p>На первую покупку</p>
+                </div>
+            </div>
+        </section>
 
-    <!-- О себе -->
-    <section id="about">
-        <div class="container">
-            <div class="section-title">
-                <h2>Обо мне</h2>
-                <p>Узнайте больше о моем опыте и профессиональном пути</p>
-            </div>
-            
-            <div class="about-content">
-                <div class="about-img">
-                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="Моя фотография">
+        <!-- Популярные категории -->
+        <section class="popular-categories">
+            <h2><i class="fas fa-fire"></i> Популярные категории</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Смартфоны">
+                    <div class="category-overlay">
+                        <h3>Смартфоны</h3>
+                        <p>Более 500 моделей</p>
+                    </div>
                 </div>
-                <div class="about-text">
-                    <h3>Моя история</h3>
-                    <p>Я веб-разработчик с более чем 3-летним опытом создания современных и интуитивно понятных веб-сайтов. Специализируюсь на фронтенд-разработке с использованием HTML, CSS и JavaScript.</p>
-                    <p>Моя цель - создавать не только визуально привлекательные, но и функциональные веб-приложения, которые решают задачи пользователей и бизнеса.</p>
-                    <p>Постоянно изучаю новые технологии и фреймворки, чтобы оставаться в курсе современных трендов веб-разработки.</p>
-                    
-                    <div class="stats-container">
-                        <h4>Статистика:</h4>
-                        <div class="stats-grid">
-                            <div class="stat-item">
-                                <div class="counter" data-target="24">0</div>
-                                <p>Завершенных проекта</p>
-                            </div>
-                            <div class="stat-item">
-                                <div class="counter" data-target="3">0</div>
-                                <p>Года опыта</p>
-                            </div>
-                            <div class="stat-item">
-                                <div class="counter" data-target="18">0</div>
-                                <p>Довольных клиентов</p>
-                            </div>
-                        </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Ноутбуки">
+                    <div class="category-overlay">
+                        <h3>Ноутбуки</h3>
+                        <p>Игровые и рабочие</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Обувь">
+                    <div class="category-overlay">
+                        <h3>Обувь</h3>
+                        <p>Кроссовки, туфли, ботинки</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1522338242990-8f4c786e8b2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Красота">
+                    <div class="category-overlay">
+                        <h3>Красота</h3>
+                        <p>Косметика и парфюмерия</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Навыки -->
-    <section id="skills">
-        <div class="container">
-            <div class="section-title">
-                <h2>Мои навыки</h2>
-                <p>Технологии и инструменты, которые я использую в работе</p>
+        <!-- Рекомендуемые товары -->
+        <section class="featured">
+            <div class="section-header">
+                <h2><i class="fas fa-star"></i> Рекомендуем вам</h2>
+                <a href="#" class="see-all">Смотреть все →</a>
             </div>
-            
-            <div class="skills-container">
-                <div class="skill-item hidden">
-                    <div class="skill-icon">
-                        <i class="fab fa-html5"></i>
-                    </div>
-                    <h3>HTML5</h3>
-                    <p>Семантическая верстка, доступность, современные API</p>
-                </div>
-                
-                <div class="skill-item hidden">
-                    <div class="skill-icon">
-                        <i class="fab fa-css3-alt"></i>
-                    </div>
-                    <h3>CSS3</h3>
-                    <p>Flexbox, Grid, анимации, адаптивный дизайн</p>
-                </div>
-                
-                <div class="skill-item hidden">
-                    <div class="skill-icon">
-                        <i class="fab fa-js"></i>
-                    </div>
-                    <h3>JavaScript</h3>
-                    <p>ES6+, DOM манипуляции, асинхронное программирование</p>
-                </div>
-                
-                <div class="skill-item hidden">
-                    <div class="skill-icon">
-                        <i class="fas fa-paint-brush"></i>
-                    </div>
-                    <h3>UI/UX Дизайн</h3>
-                    <p>Прототипирование, пользовательские интерфейсы, Figma</p>
-                </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Товары будут добавлены через JS -->
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Портфолио -->
-    <section id="portfolio">
-        <div class="container">
-            <div class="section-title">
-                <h2>Мое портфолио</h2>
-                <p>Примеры моих последних работ</p>
-            </div>
-            
-            <div class="portfolio-filter">
-                <button class="filter-btn active" data-filter="all">Все работы</button>
-                <button class="filter-btn" data-filter="web">Веб-сайты</button>
-                <button class="filter-btn" data-filter="app">Приложения</button>
-                <button class="filter-btn" data-filter="design">Дизайн</button>
-            </div>
-            
-            <div class="portfolio-grid">
-                <div class="portfolio-item" data-category="web">
-                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="Проект 1" class="portfolio-img">
-                    <div class="portfolio-overlay">
-                        <h3>Корпоративный сайт</h3>
-                        <p>Полнофункциональный сайт для IT-компании</p>
-                        <a href="#" class="btn portfolio-btn">Подробнее</a>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item" data-category="app">
-                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="Проект 2" class="portfolio-img">
-                    <div class="portfolio-overlay">
-                        <h3>Мобильное приложение</h3>
-                        <p>Приложение для управления задачами</p>
-                        <a href="#" class="btn portfolio-btn">Подробнее</a>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item" data-category="design">
-                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=928&q=80" alt="Проект 3" class="portfolio-img">
-                    <div class="portfolio-overlay">
-                        <h3>Дизайн интерфейса</h3>
-                        <p>UI/UX дизайн для финансового сервиса</p>
-                        <a href="#" class="btn portfolio-btn">Подробнее</a>
-                    </div>
+        <!-- Акции дня -->
+        <section class="daily-deals">
+            <div class="section-header">
+                <h2><i class="fas fa-clock"></i> Акции дня</h2>
+                <div class="timer">
+                    <span>До конца акции:</span>
+                    <div class="time" id="timer">12:45:33</div>
                 </div>
             </div>
-        </div>
-    </section>
+            <div class="deals-grid" id="dealsGrid">
+                <!-- Акционные товары будут добавлены через JS -->
+            </div>
+        </section>
 
-    <!-- Контакты -->
-    <section id="contact">
-        <div class="container">
-            <div class="section-title">
-                <h2>Свяжитесь со мной</h2>
-                <p>Готовы обсудить ваш проект? Напишите мне!</p>
+        <!-- Бестселлеры -->
+        <section class="bestsellers">
+            <h2><i class="fas fa-crown"></i> Бестселлеры</h2>
+            <div class="bestsellers-grid">
+                <div class="bestseller-card">
+                    <div class="bestseller-badge">№1</div>
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Кроссовки Nike">
+                    <h3>Кроссовки Nike Air Max</h3>
+                    <p>Продано: 1245 шт.</p>
+                </div>
+                <div class="bestseller-card">
+                    <div class="bestseller-badge">№2</div>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Кроссовки">
+                    <h3>Кроссовки Adidas Ultraboost</h3>
+                    <p>Продано: 987 шт.</p>
+                </div>
+                <div class="bestseller-card">
+                    <div class="bestseller-badge">№3</div>
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Наушники">
+                    <h3>Наушники Sony WH-1000XM4</h3>
+                    <p>Продано: 856 шт.</p>
+                </div>
             </div>
-            
-            <div class="contact-container">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
+        </section>
+
+        <!-- Новинки -->
+        <section class="new-arrivals">
+            <h2><i class="fas fa-rocket"></i> Новинки</h2>
+            <div class="new-grid">
+                <div class="new-card">
+                    <div class="new-badge">NEW</div>
+                    <img src="https://images.unsplash.com/photo-1600003263720-95b45a4035d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Умные часы">
+                    <h3>Apple Watch Series 8</h3>
+                    <p>Новая модель 2023</p>
+                </div>
+                <div class="new-card">
+                    <div class="new-badge">NEW</div>
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Фотоаппарат">
+                    <h3>Canon EOS R6 Mark II</h3>
+                    <p>Беззеркальная камера</p>
+                </div>
+                <div class="new-card">
+                    <div class="new-badge">NEW</div>
+                    <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Солнечные очки">
+                    <h3>Ray-Ban Aviator</h3>
+                    <p>Коллекция 2023</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Товары со скидкой -->
+        <section class="discount-section">
+            <h2><i class="fas fa-percentage"></i> Товары со скидкой</h2>
+            <div class="discount-grid" id="discountGrid">
+                <!-- Товары со скидкой будут добавлены через JS -->
+            </div>
+        </section>
+
+        <!-- Бренды -->
+        <section class="brands">
+            <h2><i class="fas fa-tags"></i> Популярные бренды</h2>
+            <div class="brands-grid">
+                <div class="brand"><img src="https://logos-world.net/wp-content/uploads/2020/04/Apple-Logo.png" alt="Apple"></div>
+                <div class="brand"><img src="https://logos-world.net/wp-content/uploads/2020/04/Samsung-Logo.png" alt="Samsung"></div>
+                <div class="brand"><img src="https://logos-world.net/wp-content/uploads/2020/04/Sony-Logo.png" alt="Sony"></div>
+                <div class="brand"><img src="https://logos-world.net/wp-content/uploads/2020/04/Nike-Logo.png" alt="Nike"></div>
+                <div class="brand"><img src="https://logos-world.net/wp-content/uploads/2020/04/Adidas-Logo.png" alt="Adidas"></div>
+                <div class="brand"><img src="https://logos-world.net/wp-content/uploads/2020/09/LG-Logo.png" alt="LG"></div>
+            </div>
+        </section>
+
+        <!-- Отзывы -->
+        <section class="reviews">
+            <h2><i class="fas fa-comment-alt"></i> Отзывы покупателей</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Анна">
                         <div>
-                            <h3>Адрес</h3>
-                            <p>г. Москва, ул. Примерная, д. 10</p>
+                            <h4>Анна Петрова</h4>
+                            <div class="stars">★★★★★</div>
                         </div>
                     </div>
-                    
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <div>
-                            <h3>Телефон</h3>
-                            <p>+7 (999) 123-45-67</p>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div>
-                            <h3>Email</h3>
-                            <p>hello@portfolio.ru</p>
-                        </div>
-                    </div>
+                    <p>"Заказывала ноутбук, пришел через 2 дня. Отличное качество, все работает. Быстрая доставка и вежливые курьеры!"</p>
                 </div>
-                
-                <div class="contact-form">
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <input type="text" id="name" placeholder="Ваше имя" required>
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Дмитрий">
+                        <div>
+                            <h4>Дмитрий Иванов</h4>
+                            <div class="stars">★★★★☆</div>
                         </div>
-                        
-                        <div class="form-group">
-                            <input type="email" id="email" placeholder="Ваш Email" required>
+                    </div>
+                    <p>"Покупаю на QuickBuy регулярно. Цены ниже, чем в других магазинах. Иногда бывают задержки с доставкой, но в целом все отлично."</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="https://randomuser.me/api/portraits/women/67.jpg" alt="Елена">
+                        <div>
+                            <h4>Елена Смирнова</h4>
+                            <div class="stars">★★★★★</div>
                         </div>
-                        
-                        <div class="form-group">
-                            <textarea id="message" placeholder="Ваше сообщение" required></textarea>
-                        </div>
-                        
-                        <button type="submit" class="btn">Отправить сообщение</button>
-                    </form>
+                    </div>
+                    <p>"Шикарный выбор косметики! Все оригинальное, приходит в хорошей упаковке. Часто бывают акции, можно купить со скидкой."</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Блог -->
+        <section class="blog">
+            <h2><i class="fas fa-newspaper"></i> Полезные статьи</h2>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Техника">
+                    <div class="blog-content">
+                        <h3>Как выбрать ноутбук для работы и учебы</h3>
+                        <p>Сравнение процессоров, объем оперативной памяти и другие важные параметры...</p>
+                        <a href="#">Читать далее →</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Красота">
+                    <div class="blog-content">
+                        <h3>Топ-10 косметических средств 2023 года</h3>
+                        <p>Рейтинг лучшей косметики по версии beauty-экспертов...</p>
+                        <a href="#">Читать далее →</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Спорт">
+                    <div class="blog-content">
+                        <h3>Как выбрать спортивную обувь</h3>
+                        <p>На что обратить внимание при покупке кроссовок для бега и тренировок...</p>
+                        <a href="#">Читать далее →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Преимущества -->
+        <section class="advantages">
+            <div class="advantage">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>Быстрая доставка</h3>
+                <p>1-3 дня по всей России</p>
+            </div>
+            <div class="advantage">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Гарантия качества</h3>
+                <p>Официальная гарантия на все товары</p>
+            </div>
+            <div class="advantage">
+                <i class="fas fa-headset"></i>
+                <h3>Поддержка 24/7</h3>
+                <p>Консультации онлайн и по телефону</p>
+            </div>
+            <div class="advantage">
+                <i class="fas fa-credit-card"></i>
+                <h3>Удобная оплата</h3>
+                <p>Картой, наличными или в рассрочку</p>
+            </div>
+            <div class="advantage">
+                <i class="fas fa-undo"></i>
+                <h3>Легкий возврат</h3>
+                <p>14 дней на возврат товара</p>
+            </div>
+        </section>
+
+        <!-- Рассылка -->
+        <section class="newsletter">
+            <div class="newsletter-content">
+                <h2>Подпишитесь на рассылку</h2>
+                <p>Получайте первыми информацию о скидках и новинках</p>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Ваш email" required>
+                    <button type="submit">Подписаться</button>
+                </form>
+                <p class="newsletter-note">Подписываясь, вы соглашаетесь с политикой конфиденциальности</p>
+            </div>
+        </section>
+    </main>
 
     <!-- Футер -->
-    <footer>
+    <footer class="footer">
         <div class="container">
-            <div class="social-links">
-                <a href="#"><i class="fab fa-vk"></i></a>
-                <a href="#"><i class="fab fa-telegram"></i></a>
-                <a href="#"><i class="fab fa-github"></i></a>
-                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>QuickBuy</h3>
+                    <p>Крупнейший маркетплейс в России с 2018 года. Более 5 миллионов товаров и 10 тысяч продавцов.</p>
+                    <div class="app-download">
+                        <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play"></a>
+                        <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store"></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Покупателям</h3>
+                    <a href="#">Как сделать заказ</a>
+                    <a href="#">Доставка и оплата</a>
+                    <a href="#">Возврат товара</a>
+                    <a href="#">Вопросы и ответы</a>
+                    <a href="#">Акции и скидки</a>
+                    <a href="#">Бонусная программа</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Продавцам</h3>
+                    <a href="#">Стать продавцом</a>
+                    <a href="#">Личный кабинет</a>
+                    <a href="#">Партнерская программа</a>
+                    <a href="#">Условия сотрудничества</a>
+                    <a href="#">Реклама на площадке</a>
+                </div>
+                <div class="footer-section">
+                    <h3>О компании</h3>
+                    <a href="#">О нас</a>
+                    <a href="#">Контакты</a>
+                    <a href="#">Вакансии</a>
+                    <a href="#">Партнерам</a>
+                    <a href="#">Пресс-центр</a>
+                    <a href="#">Правовая информация</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-phone"></i> 8 (800) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> support@quickbuy.ru</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Москва, ул. Тверская, 12</p>
+                    <div class="social">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
             </div>
-            
-            <p>&copy; 2023 Моё Портфолио. Все права защищены.</p>
-            <div class="copyright">
-                <p>Сайт создан с использованием HTML, CSS и JavaScript</p>
+            <div class="footer-bottom">
+                <p>© 2023 QuickBuy. Все права защищены.</p>
+                <div class="footer-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Пользовательское соглашение</a>
+                    <a href="#">Карта сайта</a>
+                </div>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-mir"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
             </div>
         </div>
     </footer>
+
+    <!-- Корзина (модальное окно) -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Корзина</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="cartItems">
+                    <!-- Товары в корзине -->
+                </div>
+                <div class="cart-total">
+                    <p>Итого: <span id="cartTotal">0</span> ₽</p>
+                    <button class="checkout-btn">Оформить заказ</button>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
